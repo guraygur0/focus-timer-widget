@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This widget has moved to [guraygur0/guray-widgets](https://github.com/guraygur0/guray-widgets/tree/main/focus-timer).** This repository is archived; new updates and issues go there.
+
 <div align="center">
 
 # Focus Timer Widget
